@@ -1,0 +1,12 @@
+[2026-04-17] 项目分析开始
+[2026-04-17] 项目名称: docs-mcp
+[2026-04-17] 项目类型: MCP服务端项目
+[2026-04-17] 编程语言: nodejs (TypeScript)
+[2026-04-17] 项目状态: 正常维护中,非SKILL项目
+[2026-04-17] MCP SDK: 使用 @modelcontextprotocol/sdk
+[2026-04-17] 支持协议: stdio, http (streamable-http)
+[2026-04-17] 合规性检查: 符合npm合规政策
+[2026-04-17] 主要包: @speakeasy-api/docs-mcp-server (MCP服务器)
+[2026-04-17] Bin入口: docs-mcp-server -> dist/bin.js
+[2026-04-17] 项目结构: Turborepo monorepo,包含多个packages
+[2026-04-17] 阅读代码完成[2026-04-17] 本地测试通过,检测到2个工具: search_docs, get_doc
